@@ -1,0 +1,12 @@
+{
+  "name": "3d-object-showcase",
+  "version": "1.0.0",
+  "description": "Showcase for a 3D object from Processing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
